@@ -1,4 +1,4 @@
-# Video Game Sales — Exploratory Data Analysis & Visual Story
+# Video Game Sales Exploratory Data Analysis and Visual Story
 
 An exploratory data analysis and visual storytelling project uncovering historical trends, regional preferences, platform lifecycles, and publisher dominance across more than 16,500 video game releases.
 
