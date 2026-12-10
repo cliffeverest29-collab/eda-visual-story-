@@ -2,7 +2,7 @@
 
 An exploratory data analysis and visual storytelling project uncovering historical trends, regional preferences, platform lifecycles, and publisher dominance across more than 16,500 video game releases.
 
-The global video game market has evolved dramatically over four decades—from early console wars to modern multi-platform blockbusters. This project explores the **Video Game Sales** dataset to answer key questions:
+The global video game market has evolved dramatically over four decades from early console wars to modern multi-platform blockbusters. This project explores the **Video Game Sales** dataset to answer key questions:
 
 - **How have global video game sales evolved over time**, and what drove major industry peaks and declines?
 - **Which genres and platforms dominate**, and how do platform lifecycles rise and fade?
