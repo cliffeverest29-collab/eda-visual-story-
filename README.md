@@ -20,11 +20,5 @@ The global video game market has evolved dramatically over four decades from ear
 ## Repository Structure
 
 ```text
-eda-visual-story-/
-├── data/
-│   └── vgsales.csv               # Raw dataset
-├── notebooks/
-│   └── eda_visual_story.ipynb    # Main exploratory analysis & visual narrative
-├── visuals/                      # Exported charts and figures
-├── requirements.txt              # Python dependencies
-└── README.md                     # Project documentation
+<repo-root>
+
