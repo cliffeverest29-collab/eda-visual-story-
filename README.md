@@ -1,6 +1,6 @@
 # Video Game Sales Exploratory Data Analysis and Visual Story
 
-An exploratory data analysis and visual storytelling project uncovering historical trends, regional preferences, platform lifecycles, and publisher dominance across more than 16,500 video game releases.
+Exploratory data analysis of historical video game sales, examining regional performance, genre patterns, hit concentration and multiplatform rollups.
 
 The global video game market has evolved dramatically over four decades from early console wars to modern multi-platform blockbusters. This project explores the **Video Game Sales** dataset to answer key questions:
 
